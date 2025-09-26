@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ybTYtbk+Dq4=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\Sys\\NetworkMonitor\\NetworkMonitor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pratt\\.nuget\\packages\\system.codedom\\8.0.0\\system.codedom.8.0.0.nupkg.sha512",
+    "C:\\Users\\pratt\\.nuget\\packages\\system.management\\8.0.0\\system.management.8.0.0.nupkg.sha512",
+    "C:\\Users\\pratt\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
